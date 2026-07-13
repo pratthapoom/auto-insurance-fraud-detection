@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+category-encoders
+optuna
+joblib
+xgboost
+lightgbm
+catboost
+shap
+jupyter
+autogluon.tabular
